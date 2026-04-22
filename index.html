@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assignment: UI Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>JavaScript UI Interaction Lab</h1>
+        <div id="score-board">Passed: <span id="pass-count">0</span> / 25</div>
+    </header>
+
+    <main id="app-container">
+        <!-- Questions start here -->
+        <div class="question-box" id="q1">
+            <h3>1. Update Text</h3>
+            <p>Write a function <code>updateTitle()</code> to change the text below to "Project Complete".</p>
+            <div class="output" id="title-text">Old Title</div>
+        </div>
+
+        <div class="question-box" id="q2">
+            <h3>2. Square Area Arrow Function</h3>
+            <p>Create an arrow function <code>getSquareArea</code> that takes a side length (5) and returns the area.</p>
+            <div class="output" id="q2-out">Result: </div>
+        </div>
+
+        <div class="question-box" id="q3">
+            <h3>3. Change Border Style</h3>
+            <p>Create <code>applyBorder()</code> to give the box below a "5px dashed purple" border.</p>
+            <div class="output target-box" id="border-box">Target Box</div>
+        </div>
+
+        <div class="question-box" id="q4">
+            <h3>4. Nested Object Access</h3>
+            <p>Create an object <code>company</code> with a nested <code>address</code> object containing <code>city: "New York"</code>. Return the city.</p>
+            <div class="output" id="q4-out"></div>
+        </div>
+
+        <div class="question-box" id="q5">
+            <h3>5. Hide Element</h3>
+            <p>Create <code>removeWarning()</code> that sets the display of the red box to "none".</p>
+            <div class="output warning" id="warning-box">WARNING</div>
+        </div>
+
+        <div class="question-box" id="q6">
+            <h3>6. Create and Append</h3>
+            <p>Create <code>addSpan()</code> that creates a <code>&lt;span&gt;</code> with text "New Child" and appends it to the container.</p>
+            <div class="output" id="span-container"></div>
+        </div>
+
+        <div class="question-box" id="q7">
+            <h3>7. CSS Shadow</h3>
+            <p>Create <code>addShadow()</code> to add a "10px 10px 5px grey" box-shadow to the box below.</p>
+            <div class="output target-box" id="shadow-box">Shadow Me</div>
+        </div>
+
+        <div class="question-box" id="q8">
+            <h3>8. Template Literal Greeting</h3>
+            <p>Create an arrow function <code>sayHello</code> that takes <code>name</code> and returns "Welcome, [name]!".</p>
+            <div class="output" id="q8-out"></div>
+        </div>
+
+        <div class="question-box" id="q9">
+            <h3>9. Change Text Color</h3>
+            <p>Create <code>paintItGreen()</code> to change the text color of the paragraph below to "green".</p>
+            <div class="output" id="green-text">Change my color</div>
+        </div>
+
+        <div class="question-box" id="q10">
+            <h3>10. Object Method</h3>
+            <p>Create an object <code>calculator</code> with a method <code>double(n)</code> that returns <code>n * 2</code>.</p>
+            <div class="output" id="q10-out"></div>
+        </div>
+
+        <div class="question-box" id="q11">
+            <h3>11. Font Weight Toggle</h3>
+            <p>Create <code>makeBold()</code> to change the font-weight of the text below to "bold".</p>
+            <div class="output" id="bold-text">Make me thick!</div>
+        </div>
+
+        <div class="question-box" id="q12">
+            <h3>12. Count Children</h3>
+            <p>Create <code>countItems()</code> that returns the number of <code>&lt;li&gt;</code> inside the list below.</p>
+            <div class="output">
+                <ul id="item-list"><li>1</li><li>2</li><li>3</li></ul>
+                <div id="q12-out">Count: </div>
+            </div>
+        </div>
+
+        <div class="question-box" id="q13">
+            <h3>13. Change Image Source</h3>
+            <p>Create <code>updateImage()</code> to change the src of the image to "https://via.placeholder.com/50".</p>
+            <div class="output">
+                <img id="profile-img" src="" alt="Placeholder">
+            </div>
+        </div>
+
+        <div class="question-box" id="q14">
+            <h3>14. String Length</h3>
+            <p>Create an arrow function <code>getLen</code> that returns the length of the string "JavaScript".</p>
+            <div class="output" id="q14-out"></div>
+        </div>
+
+        <div class="question-box" id="q15">
+            <h3>15. Array inside Object</h3>
+            <p>Create an object <code>playlist</code> with a property <code>songs</code> (array). Add "Song A" and return the first element.</p>
+            <div class="output" id="q15-out"></div>
+        </div>
+
+        <div class="question-box" id="q16">
+            <h3>16. ID Selector</h3>
+            <p>Create <code>selectAndClear()</code> to set the innerHTML of #clear-me to empty string.</p>
+            <div class="output" id="clear-me">Clear this content</div>
+        </div>
+
+        <div class="question-box" id="q17">
+            <h3>17. Multiple CSS Changes</h3>
+            <p>Create <code>styleBox()</code> to change #style-box width to "200px" and height to "50px".</p>
+            <div class="output target-box" id="style-box">Resizing</div>
+        </div>
+
+        <div class="question-box" id="q18">
+            <h3>18. Logical Arrow Function</h3>
+            <p>Create an arrow function <code>isPositive</code> that returns true if a number is > 0.</p>
+            <div class="output" id="q18-out"></div>
+        </div>
+
+        <div class="question-box" id="q19">
+            <h3>19. Change Opacity</h3>
+            <p>Create <code>makeGhost()</code> to change the opacity of #ghost-box to 0.2.</p>
+            <div class="output target-box" id="ghost-box">Fading Away</div>
+        </div>
+
+        <div class="question-box" id="q20">
+            <h3>20. Delete Object Property</h3>
+            <p>Create an object <code>car</code> with <code>price: 100</code>. Delete <code>price</code> and return the object.</p>
+            <div class="output" id="q20-out"></div>
+        </div>
+
+        <div class="question-box" id="q21">
+            <h3>21. Class Addition</h3>
+            <p>Create <code>highlight()</code> to add the class "yellow-bg" to the text below.</p>
+            <div class="output" id="highlight-me">Highlight Me</div>
+        </div>
+
+        <div class="question-box" id="q22">
+            <h3>22. Round Number Arrow</h3>
+            <p>Create an arrow function <code>roundNum</code> that returns <code>Math.round(4.7)</code>.</p>
+            <div class="output" id="q22-out"></div>
+        </div>
+
+        <div class="question-box" id="q23">
+            <h3>23. Parent Element</h3>
+            <p>Create <code>colorParent()</code> to change the background of the parent of #child-node to "pink".</p>
+            <div class="output" style="padding: 10px;" id="parent-node">
+                <span id="child-node">I have a parent</span>
+            </div>
+        </div>
+
+        <div class="question-box" id="q24">
+            <h3>24. InnerHTML vs TextContent</h3>
+            <p>Create <code>addHTML()</code> to set #html-box innerHTML to "&lt;em&gt;Italic&lt;/em&gt;".</p>
+            <div class="output" id="html-box">Normal</div>
+        </div>
+
+        <div class="question-box" id="q25">
+            <h3>25. Final Object Check</h3>
+            <p>Create an object <code>settings</code> with <code>theme: "dark"</code>. Return a string "Theme is dark" using the object property.</p>
+            <div class="output" id="q25-out"></div>
+        </div>
+    </main>
+
+    <script src="solution.js"></script>
+    <script src="tester.js"></script>
+</body>
+</html>
